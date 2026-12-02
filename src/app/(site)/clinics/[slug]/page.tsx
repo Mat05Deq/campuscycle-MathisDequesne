@@ -124,6 +124,7 @@ export default async function ClinicPage({ params }: Props) {
             <h2 id="about" className="text-2xl">About the clinic</h2>
             <p className="max-w-(--container-reading)">{clinic.summary}</p>
           </section>
+          {/* W5: show the clinic's "What to bring" list here, the same way this page shows its prices below. */}
           {clinic.whatToBring && clinic.whatToBring.length > 0 && (
   <section aria-labelledby="what-to-bring" className="grid gap-3">
     <h2 id="what-to-bring" className="text-2xl">What to bring</h2>
